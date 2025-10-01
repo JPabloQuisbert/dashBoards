@@ -1,0 +1,45 @@
+[
+  {
+    "nombre": "ammi",
+    "id": "83435922-37c3-47f6-8bfb-b86db5816006",
+    "imagen": "/uploads/1759295167161.png",
+    "areas": {
+      "rally": 12,
+      "memoria": 23,
+      "cartas": 10,
+      "declaracion": 19
+    }
+  },
+  {
+    "nombre": "shalom",
+    "id": "60ac3716-c8d7-420d-9f81-2b5c01033574",
+    "imagen": "/uploads/1759295174960.png",
+    "areas": {
+      "rally": 0,
+      "memoria": 10,
+      "cartas": 12,
+      "declaracion": 5
+    }
+  },
+  {
+    "nombre": "alfa y omega",
+    "id": "607b6169-1531-431b-9071-3639e5afd9e4",
+    "imagen": "/uploads/1759295186776.png",
+    "areas": {
+      "rally": 1,
+      "memoria": 16,
+      "cartas": 13,
+      "declaracion": 24
+    }
+  },
+  {
+    "nombre": "canaan",
+    "id": "977a47f5-0abe-490e-9089-4a3e73232b03",
+    "imagen": "/uploads/1759295951848.png"
+  },
+  {
+    "nombre": "munaypata",
+    "id": "95e6bd52-dabb-468c-90bf-0f1c4acd4ab2",
+    "imagen": "/uploads/1759295968759.png"
+  }
+]
